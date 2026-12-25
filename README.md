@@ -132,3 +132,7 @@ swift run vp try "look up Ada Lovelace"   # one request, step by step
 | `MenuBar` | Everything you see |
 | `VoicePilot` | The app that joins the parts |
 | `PretendMac`, `vp` | The make-believe Mac, and the tool that uses it |
+
+## Licence
+
+[MIT](LICENSE). The AI models have their own licences.
