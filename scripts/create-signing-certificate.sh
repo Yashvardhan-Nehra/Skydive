@@ -4,10 +4,10 @@
 set -euo pipefail
 umask 077
 
-name="VoicePilot Signing"
+name="Skydive Signing"
 # A second one would make macOS ask for the app's permissions again.
-if security find-identity -p codesigning | grep -qF "\"$name\""; then
-  echo "\"$name\" is already in your Keychain."
+if security find-identity -p codesigning | grep -qE '"(Skydive|VoicePilot) Signing"'; then
+  echo "The signing certificate is already in your Keychain."
   exit
 fi
 

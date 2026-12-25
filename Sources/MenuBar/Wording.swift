@@ -3,7 +3,7 @@ import SwiftUI
 
 // Words and symbols that the menu, the panel and Settings share.
 
-let appName = "VoicePilot"
+let appName = "Skydive"
 
 extension AppStatus {
     var isBusy: Bool {

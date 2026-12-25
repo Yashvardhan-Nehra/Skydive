@@ -17,7 +17,7 @@ public actor ClaudeProgram: ActionModel {
         name = ClaudeModel.name(of: modelID)
         start = {
             // An empty folder of its own, so that nothing of the person's is in reach.
-            let folder = FileManager.default.temporaryDirectory.appending(path: "VoicePilot-claude")
+            let folder = FileManager.default.temporaryDirectory.appending(path: "Skydive-claude")
             try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
             return try ProgramRun(program, Self.arguments(modelID: modelID), environment: Self.environment(from: ProcessInfo.processInfo.environment), folder: folder)
         }

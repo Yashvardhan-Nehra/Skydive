@@ -181,7 +181,7 @@ final class AppController: NSObject, NSApplicationDelegate {
         return TaskRunner(
             commands: InstantCommands(), labels: LabelFinder(),
             // Its own windows are off limits too, so no model can change the settings.
-            safety: SafetyCheck(privateApps: settings.privateApps + [Bundle.main.bundleIdentifier ?? "VoicePilot"], privateSites: settings.privateSites),
+            safety: SafetyCheck(privateApps: settings.privateApps + [Bundle.main.bundleIdentifier ?? "Skydive"], privateSites: settings.privateSites),
             mac: mac, person: ui,
             model: settings.mode == .claude ? claude : try local(),
             helper: settings.mode == .hybrid ? claude : nil)

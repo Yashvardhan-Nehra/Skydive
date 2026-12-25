@@ -5,7 +5,7 @@ let parts = ["Commands", "Safety", "MacControl", "ClaudeConnection", "LocalModel
 let onMainActor: [SwiftSetting] = [.defaultIsolation(MainActor.self)]
 
 let package = Package(
-    name: "VoicePilot",
+    name: "Skydive",
     platforms: [.macOS(.v26)],
     targets: [.target(name: "Core"), .testTarget(name: "CoreTests", dependencies: ["Core"])]
         // Parts know only Core, never each other.
@@ -16,7 +16,7 @@ let package = Package(
         + [
             .target(name: "MenuBar", dependencies: ["Core"], swiftSettings: onMainActor),
             .testTarget(name: "MenuBarTests", dependencies: ["Core", "MenuBar"]),
-            .executableTarget(name: "VoicePilot",
+            .executableTarget(name: "Skydive",
                               dependencies: ["Core", "MenuBar"] + parts.filter { $0 != "PretendMac" }.map { .target(name: $0) },
                               swiftSettings: onMainActor),
             .executableTarget(name: "vp", dependencies: ["Core"] + parts.map { .target(name: $0) }),

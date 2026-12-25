@@ -96,7 +96,7 @@ struct GemmaFiles: Sendable {
     var draft: URL
 
     static var installed: GemmaFiles {
-        let folder = URL.applicationSupportDirectory.appending(path: "VoicePilot/Models")
+        let folder = URL.applicationSupportDirectory.appending(path: "Skydive/Models")
         let program = ["/opt/homebrew/bin/llama-server", "/usr/local/bin/llama-server"].first(where: FileManager.default.isExecutableFile)
         return GemmaFiles(program: program.map { URL(filePath: $0) }, model: folder.appending(path: "gemma-4-12B-it-Q4_0.gguf"),
                           draft: folder.appending(path: "mtp-gemma-4-12B-it-Q4_0.gguf"))
@@ -105,7 +105,7 @@ struct GemmaFiles: Sendable {
     var problem: String? {
         if program == nil { return "Gemma needs llama.cpp. Run “brew install llama.cpp” in Terminal." }
         let missing = [model, draft].first { !FileManager.default.fileExists(atPath: $0.path(percentEncoded: false)) }
-        return missing.map { "“\($0.lastPathComponent)” is missing from the Models folder of VoicePilot in Application Support." }
+        return missing.map { "“\($0.lastPathComponent)” is missing from the Models folder of Skydive in Application Support." }
     }
 }
 

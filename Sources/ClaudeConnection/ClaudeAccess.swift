@@ -142,7 +142,7 @@ extension ClaudeAccess {
 /// The login Keychain, which never syncs with iCloud, so the key stays on this Mac.
 private enum Keychain {
     private static var item: [CFString: Any] {
-        [kSecClass: kSecClassGenericPassword, kSecAttrService: "VoicePilot", kSecAttrAccount: "Claude API key"]
+        [kSecClass: kSecClassGenericPassword, kSecAttrService: "Skydive", kSecAttrAccount: "Claude API key"]
     }
 
     static var hasKey: Bool { SecItemCopyMatching(item as CFDictionary, nil) == errSecSuccess }

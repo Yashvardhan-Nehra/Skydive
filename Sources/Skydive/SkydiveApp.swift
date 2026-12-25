@@ -1,7 +1,7 @@
 import AppKit
 
 @main
-struct VoicePilotApp {
+struct SkydiveApp {
     static func main() {
         let app = NSApplication.shared
         let controller = AppController()

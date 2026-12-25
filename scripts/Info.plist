@@ -2,15 +2,16 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<!-- The app's first name. macOS ties permissions and settings to it, so changing it would reset both. -->
 	<key>CFBundleIdentifier</key><string>local.voicepilot</string>
-	<key>CFBundleName</key><string>VoicePilot</string>
-	<key>CFBundleExecutable</key><string>VoicePilot</string>
+	<key>CFBundleName</key><string>Skydive</string>
+	<key>CFBundleExecutable</key><string>Skydive</string>
 	<key>CFBundlePackageType</key><string>APPL</string>
 	<key>CFBundleShortVersionString</key><string>0.1</string>
 	<key>CFBundleVersion</key><string>1</string>
 	<key>LSMinimumSystemVersion</key><string>26.0</string>
 	<key>LSUIElement</key><true/>
-	<key>NSMicrophoneUsageDescription</key><string>VoicePilot listens only while you hold the key. Your voice is turned into text on this Mac and is not saved.</string>
-	<key>NSSpeechRecognitionUsageDescription</key><string>VoicePilot turns your voice into text on this Mac.</string>
+	<key>NSMicrophoneUsageDescription</key><string>Skydive listens only while you hold the key. Your voice is turned into text on this Mac and is not saved.</string>
+	<key>NSSpeechRecognitionUsageDescription</key><string>Skydive turns your voice into text on this Mac.</string>
 </dict>
 </plist>

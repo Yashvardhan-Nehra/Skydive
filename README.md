@@ -7,7 +7,7 @@ Control your Mac with your voice. Hold a key, say what you want, and it does it.
 > "Accept the invitation from Rahul"
 > "When does this cafe close on Saturday?"
 
-This is an independent project, inspired by the idea of OpenAI's Skydive. It is not made by, connected to or endorsed by OpenAI, and it shares no code with their product. The app itself is called **VoicePilot** in the code and on your Mac.
+This is an independent project, inspired by the idea of OpenAI's Skydive. It is not made by, connected to or endorsed by OpenAI, and it shares no code with their product.
 
 **Status:** an early version. It works, but most testing so far was on a make-believe Mac with practice pages, so watch what it does.
 
@@ -52,7 +52,7 @@ git clone https://github.com/Yashvardhan-Nehra/Skydive.git
 cd Skydive
 scripts/create-signing-certificate.sh   # once for each Mac
 scripts/build-app.sh
-open build/VoicePilot.app
+open build/Skydive.app
 ```
 
 Settings opens by itself and lists what still needs setting up. Then hold the right Option key (⌥) and speak.
@@ -61,7 +61,7 @@ The certificate stays in your login Keychain. It shows macOS that each build is 
 
 ### Use a local model
 
-Gemma 4 12B is the most capable local model tried so far. The app starts it when you speak and stops it after two minutes without use, because it takes about 10 GB of memory. It needs `brew install llama.cpp` and two files in `~/Library/Application Support/VoicePilot/Models`, both from `ggml-org/gemma-4-12B-it-GGUF` on Hugging Face:
+Gemma 4 12B is the most capable local model tried so far. The app starts it when you speak and stops it after two minutes without use, because it takes about 10 GB of memory. It needs `brew install llama.cpp` and two files in `~/Library/Application Support/Skydive/Models`, both from `ggml-org/gemma-4-12B-it-GGUF` on Hugging Face:
 
 - `gemma-4-12B-it-Q4_0.gguf` (7.2 GB)
 - `mtp-gemma-4-12B-it-Q4_0.gguf` (0.3 GB)
@@ -130,7 +130,7 @@ swift run vp try "look up Ada Lovelace"   # one request, step by step
 | `Voice` | Speech to text, reading aloud, the hold-to-talk key and Esc |
 | `Engine` | The loop that carries out one request |
 | `MenuBar` | Everything you see |
-| `VoicePilot` | The app that joins the parts |
+| `Skydive` | The app that joins the parts |
 | `PretendMac`, `vp` | The make-believe Mac, and the tool that uses it |
 
 ## Licence
